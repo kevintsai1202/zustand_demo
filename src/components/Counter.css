@@ -1,0 +1,104 @@
+.counter-container {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 10px 40px rgba(102, 126, 234, 0.4);
+  text-align: center;
+  color: white;
+}
+
+.counter-title {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.counter-display {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 1.5rem 3rem;
+  margin-bottom: 1.5rem;
+  display: inline-block;
+}
+
+.counter-value {
+  font-size: 4rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.counter-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.counter-btn {
+  width: 60px;
+  height: 60px;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.counter-btn:hover {
+  transform: scale(1.1);
+}
+
+.counter-btn:active {
+  transform: scale(0.95);
+}
+
+.counter-btn.increase {
+  background: #4ade80;
+  color: white;
+  box-shadow: 0 4px 15px rgba(74, 222, 128, 0.5);
+}
+
+.counter-btn.increase:hover {
+  background: #22c55e;
+}
+
+.counter-btn.decrease {
+  background: #f87171;
+  color: white;
+  box-shadow: 0 4px 15px rgba(248, 113, 113, 0.5);
+}
+
+.counter-btn.decrease:hover {
+  background: #ef4444;
+}
+
+.counter-btn.reset {
+  width: auto;
+  padding: 0 1.5rem;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.25);
+  color: white;
+  font-size: 1rem;
+}
+
+.counter-btn.reset:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.counter-hint {
+  font-size: 0.85rem;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.counter-hint code {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-family: 'Fira Code', monospace;
+}
